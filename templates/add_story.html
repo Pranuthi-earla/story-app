@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Story</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>✍️ Add a New Story</h1>
+
+    <form method="post">
+        <input type="text" name="title" placeholder="Story title" required><br><br>
+        <textarea name="content" placeholder="Write your story..." rows="6" required></textarea><br><br>
+        <button type="submit">Publish</button>
+    </form>
+
+    <br>
+    <a href="/">Home</a>
+</body>
+</html>

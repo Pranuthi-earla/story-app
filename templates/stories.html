@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stories</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>📚 My Stories</h1>
+
+    {% for story in stories %}
+        <h2>{{ story.title }}</h2>
+        <p>{{ story.content }}</p>
+        <hr>
+    {% endfor %}
+
+    <a href="/">Back to Home</a>
+</body>
+</html>
